@@ -1,0 +1,89 @@
+body {
+  /* Estilo y contenido */
+  margin: 0;
+  font-family: Arial;
+  background: #1f1f23;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  /* Caja  formulario */
+  width: 380px;
+  background: #2a2a2e;
+  border-radius: 12px;
+}
+
+header {
+  /*  logo y título */
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  background: #222;
+}
+
+.logo {
+  /* Círculo del logo */
+  width: 40px;
+  height: 40px;
+  background: #ff4d6d;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  /* formulario */
+  padding: 15px;
+}
+
+
+
+input {
+  /* los rectangulos ovalados donde va el texto  */
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #969292;
+  background: transparent;
+  color: white;
+  border-radius: 6px;
+}
+
+.fila {
+  /* Coloca contraseña y confirmar la una al 
+  lado de la otra y con el gap la separacion  */
+  display: flex;
+  gap: 25px;
+}
+
+.niveles {
+  /* Opciones de radio en fila */
+  display: flex;
+  gap: 35px;
+  margin-bottom: 10px;
+}
+
+button {
+  /* Boton crear cuenta  */
+  width: 100%;
+  padding: 10px;
+  background: #e68799;
+  border: none;
+  color: white;
+  border-radius: 15px;
+}
+
+.texto {
+  /* Texto de iniciar cuenta */
+  text-align: center;
+}
+
+a {
+  /* enlaces de iniciar secion para que tenga colorcito  */
+  color: #ff4d6d;
+}
